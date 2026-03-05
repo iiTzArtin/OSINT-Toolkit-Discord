@@ -1,0 +1,18 @@
+{
+    "token": "your_bot_token",
+    "clientId": "your_client_id",
+    "guildId": "your_guild_id",
+    "prefix": "^",
+    "apiKeys": {
+        "ipinfo": "your_ipinfo_api_key",
+        "ipapi": "your_ipapi_api_key",
+        "virusTotal": "your_virusTotal_api_key",
+        "shodan": "your_shodan_api_key",
+        "securityTrails": "your_securityTrails_api_key"
+    },
+    "_note": "Breach checks use XposedOrNot (Free API) and do not require a key for email checks.",
+    "settings": {
+        "cooldown": 5000,
+        "rateLimit": 5
+    }
+}
